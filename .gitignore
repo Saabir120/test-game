@@ -1,0 +1,52 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Visual Studio cache
+.vs/
+
+# Auto-generated project files
+ExportedObj/
+.consult/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# TextMesh Pro
+[Tt]extMesh Pro/Plugins/*.asset
+
+# Collab
+[Cc]ollab/
+
+# Plastic SCM
+[Ww]orkspaceSettings.asset
+plastic.lock
+
+# Addressables
+[Aa]ssets/*/*.bin*
+[Aa]ssets/*/*.hash
+
+# Burst
+[Bb]urstDebugInformation/
+
+# Auto-generated packages
+[Aa]ssets/StreamingAssets/aa/
+
+## IDE overviews
+.idea/
